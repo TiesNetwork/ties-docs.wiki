@@ -1,1 +1,1 @@
-Welcome to the ubermensch-docs wiki!
+Welcome to the ties-docs wiki!
