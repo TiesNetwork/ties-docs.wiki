@@ -1,0 +1,1 @@
+Data definition is done onchain. There is a smart contract containing all tablespaces, permissions, tables, fields and so on. You can use either smart contract directly or configure your tablespace via web interface: https://uiproto.tiesdb.com
