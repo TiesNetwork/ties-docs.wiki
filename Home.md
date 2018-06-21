@@ -14,4 +14,4 @@ Any application that need decentralized storage of structured data: decentralize
 
 **What is the state of Ties.DB?**
 
-Ties.DB is under development right now. There is early alpha version that presents API that can be tested by dApps willing to adopt Ties.DB. The development roadmap is [here](https://tiesdb.com).
+Ties.DB is under development right now. There is early alpha version that presents API that can be tested by dApps willing to adopt Ties.DB. The development roadmap is [here](https://tiesdb.com/#roadmap).
