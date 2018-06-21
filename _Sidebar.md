@@ -1,8 +1,9 @@
 1. [Introduction](https://github.com/TiesNetwork/ties-docs/wiki)
-1. Setting up a node
-    1. Installation
-    1. Configuration
-1. Ties.DB protocol
+1. [[Setting up a node]]
+    1. [[Installation|Installation of a node]]
+    1. [[Configuration|Configuration of a node]]
+1. [[Ties.DB protocol]]
+1. [[TQL]] - Ties.DB query language
 1. NodeJS client
     1. [Setting up](https://github.com/TiesNetwork/ties-docs/wiki/Setting-up-(NodeJS))
     1. API
