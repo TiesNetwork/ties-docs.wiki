@@ -16,7 +16,7 @@ Ties.DB protocol uses WebSocket at transport layer. So you should pass ws:// sch
 let response = await c.modify(records, pk);
 ```
 ### Arguments
-* `records` - array of `[Record](https://github.com/TiesNetwork/ties-docs/wiki/Record-(NodeJS))` objects
+* `records` - array of [Record](https://github.com/TiesNetwork/ties-docs/wiki/Record-(NodeJS)) objects
 * `pk` - Buffer, containing the user's private key
 
 ### Returns
