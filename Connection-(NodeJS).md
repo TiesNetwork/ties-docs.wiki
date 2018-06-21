@@ -15,19 +15,25 @@ Ties.DB protocol uses WebSocket at transport layer. So you should pass ws:// sch
 ```javascript
 let response = await c.modify(records, pk);
 ```
+### Arguments
+* `records` - array of Record objects
+* `pk` - Buffer, containing the user's private key
 
-`records` - array of Record objects
-`pk` - Buffer, containing the user's private key
+### Returns
+`Tag` object containing response in Ties.DB EBML format. It is either `ModificationResponse` or `Error` tag.
 
 You can pass several records in modification request. The records can insert or update rows. Since each request should be signed you need to pass your private key in `pk` argument.
 
 ## Retrieve records
 ```javascript
-let response = await c.retrieve(tql, pk);
+let response = await c.recollect(tql, pk);
 ```
+### Arguments
+* `tql` - TQL query
+* `pk` - Buffer, containing the user's private key
 
-`tql` - TQL query
-`pk` - Buffer, containing the user's private key
+### Returns
+`Tag` object containing response in Ties.DB EBML format. It is either `RecollectionResponse` or `Error` tag.
 
 You can retrieve records with TQL query. Since each request should be signed you need to pass your private key in `pk` argument
 
