@@ -9,7 +9,7 @@ let c = new Connection();
 ```javascript
 await c.connect('ws://<node address>:<port>');
 ```
-Ties.DB protocol uses WebSocket at transport layer. So you should pass ws:// schema as `connect` argument.
+Ties.DB protocol uses WebSocket at transport layer. So you should pass `ws://` schema as `connect` argument.
 
 ## Insert or modify records
 ```javascript
