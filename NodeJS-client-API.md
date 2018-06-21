@@ -30,3 +30,8 @@ let response = await c.retrieve(tql, pk);
 `pk` - Buffer, containing the user's private key
 
 You can retrieve records with TQL query. Since each request should be signed you need to pass your private key in `pk` argument
+
+## Closing connection
+```javascript
+c.close()
+```
