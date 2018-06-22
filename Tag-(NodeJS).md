@@ -63,6 +63,6 @@ Adds new child to the tag
 ### Arguments
 * `name` - name of the subtag to add. Should be valid Ties.DB EBML schema name.
 * `value` - value of the subtag
-* `tab` - a Tag object to add as a subtag
+* `tag` - a Tag object to add as a subtag
 
 
