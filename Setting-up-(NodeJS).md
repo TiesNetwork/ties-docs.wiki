@@ -3,7 +3,7 @@
 
 ## Installation
 
-There is no special installation requirements. Just install `NodeJS v9+` and add `tiesdb-client` module to your application:
+There is no special installation requirements. Provided that you have installed `NodeJS v9+` just add `tiesdb-client` module to your application:
 ```cmd
 npm install --save tiesdb-client
 ```
