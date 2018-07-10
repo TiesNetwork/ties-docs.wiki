@@ -35,7 +35,7 @@ let response = await c.recollect(tiql, pk);
 ### Returns
 `Tag` object containing response in Ties.DB EBML format. It is either `RecollectionResponse` or `Error` tag.
 
-You can retrieve records with TQL query. Since each request should be signed you need to pass your private key in `pk` argument
+You can retrieve records with TiQL query. Since each request should be signed you need to pass your private key in `pk` argument
 
 ## Closing connection
 ```javascript
