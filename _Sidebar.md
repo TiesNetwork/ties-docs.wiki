@@ -4,7 +4,7 @@
     1. [[Configuration|Configuration of a node]]
 1. [[Creating tablespaces and tables]]
 1. [[Ties.DB protocol]]
-1. [[TQL]] - Ties.DB query language
+1. [[TiQL]] - Ties.DB query language
 1. NodeJS client
     1. [[Setting up|Setting up (NodeJS)]]
     1. API
