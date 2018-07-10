@@ -14,7 +14,7 @@ We will further use async/await syntax for the sake of clearness. We presume tha
 const Client = require('tiesdb-client');
 
 let c = new Client.Connection();
-await c.connect('ws://192.168.1.44:8080/websocket');
+await c.connect('ws://<IP address>:<port>/<path>');
 
 console.log('Connected!');
 ```
