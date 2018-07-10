@@ -1,4 +1,6 @@
-Data definition is done onchain. There is a smart contract containing all tablespaces, permissions, tables, fields and so on. You can use either smart contract directly or configure your tablespace via web interface: https://uiproto.tiesdb.com
+Data definition is done onchain. There is a smart contract containing all tablespaces, permissions, tables, fields and so on. You can use either smart contract directly or configure your tablespace via web interface: https://uiproto.tiesdb.com .
+
+Each developer can have their own **tablespace**. The creator of tablespace specifies permissions on this tablespace for other users. The tablespace consists of a set of **tables**. Each table has schema - that is a set of **fields** and their **types**, **indexes** and **triggers**. Each table must specify one primary index. It can specify any number of secondary indexes.
 
 The user interface is self-explanatory. However there are some caveats you should know.
 
