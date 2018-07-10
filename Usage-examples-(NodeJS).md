@@ -10,7 +10,7 @@ We will further use async/await syntax for the sake of clearness. We presume tha
 ```
 
 ## Establishing connection to the Ties.DB node
-```
+```javascript
 const Client = require('tiesdb-client');
 
 let c = new Client.Connection();
@@ -121,3 +121,7 @@ Since all the records should be signed you must first retrieve current version o
 
     //Check response for errors
 ```
+
+## Checking response for errors
+
+...
