@@ -19,7 +19,7 @@ await c.connect('ws://192.168.1.44:8080/websocket');
 console.log('Connected!');
 ```
 
-## Insert a row into the table
+## Inserting a row into the table
 **ATTENTION!** The Ties.DB has schema so the data must comply with the schema. [[Create|Creating tablespaces and tables]] your tablespace first!
 
 ```javascript
@@ -89,7 +89,7 @@ You can also fill the record with fields one by one
     //Check response for errors    
 ```
 
-## Retrieve records
+## Retrieving records
 
 ```javascript
 
