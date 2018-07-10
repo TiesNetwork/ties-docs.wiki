@@ -6,7 +6,7 @@
 1. [[Ties.DB protocol]]
 1. [[TQL]] - Ties.DB query language
 1. NodeJS client
-    1. [Setting up](https://github.com/TiesNetwork/ties-docs/wiki/Setting-up-(NodeJS))
+    1. [[Setting up|Setting up (NodeJS)]]
     1. API
         1. [[Connection|Connection (NodeJS)]]
         1. [[Record|Record (NodeJS)]]
