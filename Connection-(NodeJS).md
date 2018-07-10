@@ -26,10 +26,10 @@ You can pass several records in modification request. The records can insert or 
 
 ## Retrieve records
 ```javascript
-let response = await c.recollect(tql, pk);
+let response = await c.recollect(tiql, pk);
 ```
 ### Arguments
-* `tql` - TQL query
+* `tiql` - TiQL query
 * `pk` - Buffer, containing the user's private key
 
 ### Returns
