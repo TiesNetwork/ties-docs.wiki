@@ -1,4 +1,4 @@
-You can communicate with Ties.DB node directly via [Ties.DB protocol]. However it is not always convinient. That is why Ties.DB clients support TiQL (Ties.DB query language).
+You can communicate with Ties.DB node directly via [[Ties.DB protocol]]. However it is not always convinient. That is why Ties.DB clients support TiQL (Ties.DB query language).
 
 TiQL is a SQL-like query language supported by Ties.DB clients. As of Alpha release TiQL only supports SELECT queries. Data modification queries are going to be added in future releases and should be made with API for now.
 
