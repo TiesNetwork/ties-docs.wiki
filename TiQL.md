@@ -13,10 +13,10 @@ FROM [keyspace_name.] table_name
 
 Sets the column to retrieve from each row in a comma separated list. At least one expression is required.
 
-* * - Returns all column values
-* aggregate(arguments) - Returns the selected column values and executes the aggregate to return a single result row. You can use the following [aggregates](https://docs.datastax.com/en/cql/3.3/cql/cql_reference/cqlSelect.html#cqlSelect__retrieving-aggregate-values): `COUNT()`, `MIN()`, `MAX()`, `SUM()`, `AVG()`.
-* function(arguments) - Executes a [native Cassandra function](https://cassandra.apache.org/doc/latest/cql/functions.html) on each target value in the returned set.
-* ::type - you can specify Ties.DB type to cast the selection result to should there be any ambiguity.
+* `*` - Returns all column values
+* `aggregate(arguments)` - Returns the selected column values and executes the aggregate to return a single result row. You can use the following [aggregates](https://docs.datastax.com/en/cql/3.3/cql/cql_reference/cqlSelect.html#cqlSelect__retrieving-aggregate-values): `COUNT()`, `MIN()`, `MAX()`, `SUM()`, `AVG()`.
+* `function(arguments)` - Executes a [native Cassandra function](https://cassandra.apache.org/doc/latest/cql/functions.html) on each target value in the returned set.
+* `::type` - you can specify Ties.DB type to cast the selection result to should there be any ambiguity.
 The list of Ties.DB types:
     * `Boolean`: true | false
     * `Integer`: -2^31 -- 2^31-1
@@ -30,6 +30,28 @@ The list of Ties.DB types:
     * `Time`: number of milliseconds since 2001-01-01UTC, 64bit
     * `Duration`: time span, number of months, and seconds.
 
+### AS alias
 
+Replaces the column name in the result set to the alias name.
 
-### 
+```SQL
+column_name AS alias
+```
+
+### filter_condition
+
+A logical expression. Ties.DB returns only those rows that return true for each relation. A relation can consist of:
+```SQL
+column_name operator term
+| column_name IN ( term , term [,  term ] . . .]
+```
+
+### operator
+The logical symbol that specifies the relationship between the two sides of the relation. Casandra supports the following operators:
+
+`= | < | > | <= | >=`
+
+### term
+
+* a constant: string, number, uuid, boolean, hex
+* a function
