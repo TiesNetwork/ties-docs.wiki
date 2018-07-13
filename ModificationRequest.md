@@ -6,25 +6,33 @@ An example of ModificationRequest follows.
 <ModificationRequest type="m">
     <!-- The consistency level expected by the client -->
     <Consistency type="u">0</Consistency>
+
     <!-- Each request should specify MessageId unique during the connection -->
     <MessageId type="u">1</MessageId>
+
     <!-- Request can contain any number of Entries -->
     <Entry type="m">
         <EntryHeader type="m">
             <EntryTablespaceName type="8">client-dev.test</EntryTablespaceName>
             <EntryTableName type="8">all_types</EntryTableName>
             <EntryTimestamp type="d">2018-07-13T11:01:24.361Z</EntryTimestamp>
+
             <!-- For the "insert" requests entry version should be 1 -->
             <EntryVersion type="u">1</EntryVersion>
+
             <!-- The keccak256 hash of all the fields of this entry -->
             <EntryFldHash type="b">cc56423295af7088dbcb99ac8176c54ef760b0db3cf5a9235e167524f272e13a</EntryFldHash>
+
             <!-- The blockchain Ties.DB works with. 60 for Ethereum -->
             <EntryNetwork type="u">60</EntryNetwork>
+
             <!-- The creator/modifier of the entry -->
             <Signer type="b">ae65baf610bad3f0d71aa3c3a8110c2d62cbeb19</Signer>
+
             <!-- The signature of modifier/creator -->
             <Signature type="b">7033b0e422a1a14f38cf756c64ffe101ffa4e700b1d3a5acce0db74c356099b005c1d9cca5e341f2d3af57cf3723ed6813d081b3ebd1605996daad79e49a746726</Signature>
         </EntryHeader>
+
         <!-- Fields of the record. -->
         <FieldList type="m">
             <Field type="m">
@@ -73,6 +81,7 @@ An example of ModificationRequest follows.
                 <FieldValue type="b">54686973206973205554462d3820d181d182d180d0bed0bad0b0</FieldValue>
             </Field>
         </FieldList>
+
         <!-- Cheques that ensure payments for this entry. Not yet implemented (as of Alpha version) -->
         <ChequeList>
         </ChequeList>
