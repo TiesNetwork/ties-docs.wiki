@@ -12,6 +12,7 @@ Ties.DB protocol is used to manipulate data. Data definition is done onchain. Se
     * `8`: printable UTF-8 Unicode text string.
     * `d`: signed integer representing timestamp, in **milliseconds** after (or before) 2001-01-01T00:00UTC.
     * `b`: binary data, otherwise uninterpreted.
+    * `m`: Master-Element - contains other EBML sub-elements of the next lower level.
 * Please note that some types, for instance, `d`, differ from [EBML reference](https://www.matroska.org/technical/specs/index.html). It represents date in milliseconds instead of nanoseconds. And `u` and `i` types can represent integers of arbitrary precision.
 
 There are several types of messages:
