@@ -1,6 +1,6 @@
-ModificationRequest is sent to insert of update rows in Ties.DB. It can contain several rows to be updated or inserted and they can target different tables and tablespaces.
+`ModificationRequest` is sent to insert of update rows in Ties.DB. It can contain several rows to be updated or inserted and they can target different tables and tablespaces.
 
-An example of `ModificationRequest` follows.
+An example of `ModificationRequest` follows (EBML represented in XML format).
 
 ```xml
 <ModificationRequest type="m">
