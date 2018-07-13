@@ -2,6 +2,18 @@ The Ties.DB protocol should be compact yet extensible. That is why we have chose
 
 Ties.DB protocol is used to manipulate data. Data definition is done onchain. See [[Creating tablespaces and tables]].
 
+**Notes**
+* EBML is binary format. However for human readability we will use XML equivalent in this doc.
+* Ties.DB EBML supports the following data types:
+    * `u`: unsigned arbitrary precision integer
+    * `i`: signed arbitrary precision integer.
+    * `f`: IEEE-754 floating point number.
+    * `s`: printable ASCII text string.
+    * `8`: printable UTF-8 Unicode text string.
+    * `d`: signed integer representing timestamp, in **milliseconds** after (or before) 2001-01-01T00:00UTC.
+    * `b`: binary data, otherwise uninterpreted.
+* Please note that `d` type differs from EBML reference. It represents date in milliseconds instead of nanoseconds and it also can be shorter of longer that 64bit.
+
 There are several types of messages:
 
 * [[ModificationRequest]] - request to modify rows
