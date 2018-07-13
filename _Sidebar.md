@@ -5,6 +5,11 @@
 1. [[Creating tablespaces and tables]]
     1. [[Types]]
 1. [[Ties.DB protocol]]
+    1. [[ModificationRequest]]
+    1. [[ModificationResponse]]
+    1. [[RecollectionRequest]]
+    1. [[RecollectionResponse]]
+    1. [[Error]]
 1. [[TiQL]] - Ties.DB query language
 1. NodeJS client
     1. [[Setting up|Setting up (NodeJS)]]
