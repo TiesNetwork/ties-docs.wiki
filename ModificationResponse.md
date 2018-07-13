@@ -1,4 +1,4 @@
-`ModificationResult` returns the results of inserting/updating entries. It contains result for each entry identified by `EntryHash` (the keccack256 hash of the corresponding `EntryHeader`).
+`ModificationResponse` returns the results of inserting/updating entries. It contains result for each entry identified by `EntryHash` (the keccack256 hash of the corresponding `EntryHeader`).
 
 An example of `ModificationResult`.
 
