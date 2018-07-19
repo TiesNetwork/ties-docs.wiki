@@ -17,6 +17,6 @@ An example of `RecollectionResponse` to the following [[TiQL]] request:
 
 This request produces the following response:
 ```xml
-
+<!-- TBD -->
 ```
 
