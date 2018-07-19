@@ -1,4 +1,5 @@
 1. [Introduction](https://github.com/TiesNetwork/ties-docs/wiki)
+1. [[Notes on latest release]]
 1. [[Setting up a node]]
 1. [[Creating tablespaces and tables]]
     1. [[Types]]
