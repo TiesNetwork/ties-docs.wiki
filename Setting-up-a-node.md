@@ -1,0 +1,1 @@
+Please, choose a [release](https://github.com/TiesNetwork/ties.db/releases) and follow release notes.
