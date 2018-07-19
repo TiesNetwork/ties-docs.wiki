@@ -23,5 +23,6 @@ Alpha version is an early release to allow early adoption of Ties.DB by dApps cu
 * There is only a Rinkeby connection (no connection to mainnet)
 * User permissions for table and tablespaces are turned off (everyone is allowed to modify any tablespace)
 * All database operations do not require cheques
+* There may be a large number of BUGs! Please feel free to [submit](https://github.com/TiesNetwork/ties.db/issues) them.
 
 Note that although the structure of the API is close to the final one there can be changes. Backward compatibility is not guaranteed until mainnet release.
